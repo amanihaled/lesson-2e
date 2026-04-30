@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lesson 2e: Where To Put a JS</title>
+</head>
+<body onload="showAlert()">
+    <p id="message"></p>
+    <script>
+        function showAlert() {
+            alert("This alert box was called with the onload event");
+            document.getElementById("message").innerHTML = "This message is written by JavaScript";
+        }
+    </script>
+</body>
+</html>
